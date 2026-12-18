@@ -1,0 +1,18 @@
+{
+  "id": "seattle-2023-11-21-demo-v1",
+  "kind": "demo",
+  "meeting_date": "2023-11-21",
+  "city": "Seattle, WA",
+  "sources": [
+    "https://seattle.legistar.com/LegislationDetail.aspx?GUID=CEA892E0-ED47-4C3B-8B48-BEF56172EE47&ID=6404509",
+    "https://seattle.legistar.com/MeetingDetail.aspx?GUID=E3A5C620-8C1F-49C6-9CF4-BC565C135FD2&ID=1138586&Options=&Search="
+  ],
+  "accessed_at": "2026-12-02",
+  "verification": "Coding agent read official records independently of MeetingBank and the mock summary. Not human verification or independent double annotation. No transcript bundled; document redistribution rights not established.",
+  "input_condition": "Official record fields identified by locators, not transcript-to-report input. Demo only.",
+  "facts": [
+    {"id": "decision", "category": "decision", "subject": "CB 120708 final council action", "expected": "passed", "input_supported": true, "verification_status": "source_checked", "human_reviewer": null, "source_index": 0, "locator": "History: November 21, 2023 City Council passed Pass; corroborated by meeting item CB 120708"},
+    {"id": "year", "category": "number", "subject": "Budget year adopted by CB 120708", "expected": 2024, "input_supported": true, "verification_status": "source_checked", "human_reviewer": null, "source_index": 0, "locator": "Title: budget for The City of Seattle for 2024; corroborated by meeting item title"},
+    {"id": "ordinance", "category": "number", "subject": "Ordinance number for CB 120708", "expected": 126955, "input_supported": true, "verification_status": "source_checked", "human_reviewer": null, "source_index": 0, "locator": "Legislation Details: Ordinance No: Ord 126955"}
+  ]
+}

@@ -1,0 +1,66 @@
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #172c32;
+  background: #f6f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+  line-height: 1.6;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+body {
+  margin: 0;
+}
+a {
+  color: #126278;
+  text-underline-offset: 4px;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button,
+a,
+select,
+input {
+  touch-action: manipulation;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+p + p {
+  margin-top: 1rem;
+}
+button {
+  cursor: pointer;
+}
+code {
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+  background: #e9eff1;
+  padding: 0.15rem 0.35rem;
+}
+small {
+  font-size: 0.875rem;
+}

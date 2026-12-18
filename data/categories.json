@@ -1,0 +1,11 @@
+{
+  "version": "0.1-provisional",
+  "status": "Provisional; refine with journalist feedback",
+  "categories": [
+    {"id": "quote", "label": "Quotation accuracy"},
+    {"id": "speaker", "label": "Speaker attribution accuracy"},
+    {"id": "number", "label": "Material numerical accuracy"},
+    {"id": "decision", "label": "Vote and decision accuracy"},
+    {"id": "unsupported", "label": "Unsupported factual claim rate"}
+  ]
+}

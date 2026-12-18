@@ -1,0 +1,859 @@
+{
+  "kind": "developer-authored-synthetic-evaluation-fixture",
+  "label": "Invented data and mocked judgments. Not journalist validated; not evidence of LLM reliability.",
+  "version": "synthetic-evaluation-v1",
+  "transcript": "[01:05:17.606 --> 01:05:37.000]\nTest Chair: Item thirty-nine: amend the fictional fund to create an emergency loan programme for local microbusinesses affected by a fictional emergency.\n\n[01:05:42.000 --> 01:05:53.000]\n>> The economic development director will present the fictional staff report.\n\n[01:05:57.000 --> 01:06:19.000]\n>> This synthetic example began in 1987 with a $900,000 grant and has made $8 million in loans.\n\n[01:06:25.000 --> 01:06:31.000]\n>> We propose $12,345 and last loans.\n\n[01:06:32.000 --> 01:06:40.000]\n>> Repayment would be up to six years.\n\n[01:06:41.000 --> 01:06:48.000]\n>> Businesses with four employees or fewer could apply.\n\n[01:06:49.000 --> 01:07:03.000]\n>> These are businesses able to obtain other loans. Both nonprofit & for-profit microbusinesses are discussed in this invented example.\n\n[01:07:04.000 --> 01:07:14.000]\n>> The modification would apply during the fictional emergency period.\n\n[01:07:15.000 --> 01:07:25.000]\n>> We would provide technical assistance to borrowers and seek repayment.\n\n[01:07:26.000 --> 01:07:32.000]\n>> Repayments are intended to replenish the fictional revolving fund, not guaranteed.\n\n[01:07:40.000 --> 01:08:32.000]\nTest Councillor A: I support assistance to microbusinesses in this synthetic test.\n\n[01:08:54.000 --> 01:09:06.000]\nTest Councillor A: I welcome no fees and payment deferment.\n\n[01:09:07.000 --> 01:09:19.000]\nTest Councillor A: The interest cap is 4.5 percent.\n\n[01:09:19.000 --> 01:09:25.000]\nTest Councillor A: I move approval of the fictional recommendation.\n\n[01:09:25.000 --> 01:10:04.000]\nTest Councillor B: I second the motion. This is invented dialogue.\n\n[01:10:05.000 --> 01:11:48.000]\n>> Two other fictional councillors discuss the synthetic programme.\n\n[01:11:52.000 --> 01:12:27.859]\n>> Synthetic roll call: nine yes responses.\n\n[01:12:29.575 --> 01:12:31.575]\n>> The fictional motion carries.\n\n[01:12:33.546 --> 01:12:35.946]\nTest Chair: Thank you.",
+  "cues": [
+    {
+      "id": "introduction",
+      "timestamp": "01:05:17.606",
+      "text": "Test Chair: Item thirty-nine: amend the fictional fund to create an emergency loan programme for local microbusinesses affected by a fictional emergency.",
+      "speaker_verified": false
+    },
+    {
+      "id": "staff",
+      "timestamp": "01:05:42.000",
+      "text": ">> The economic development director will present the fictional staff report.",
+      "speaker_verified": false
+    },
+    {
+      "id": "history",
+      "timestamp": "01:05:57.000",
+      "text": ">> This synthetic example began in 1987 with a $900,000 grant and has made $8 million in loans.",
+      "speaker_verified": false
+    },
+    {
+      "id": "loan-limit",
+      "timestamp": "01:06:25.000",
+      "text": ">> We propose $12,345 and last loans.",
+      "speaker_verified": false
+    },
+    {
+      "id": "repayment",
+      "timestamp": "01:06:32.000",
+      "text": ">> Repayment would be up to six years.",
+      "speaker_verified": false
+    },
+    {
+      "id": "employees",
+      "timestamp": "01:06:41.000",
+      "text": ">> Businesses with four employees or fewer could apply.",
+      "speaker_verified": false
+    },
+    {
+      "id": "eligibility",
+      "timestamp": "01:06:49.000",
+      "text": ">> These are businesses able to obtain other loans. Both nonprofit & for-profit microbusinesses are discussed in this invented example.",
+      "speaker_verified": false
+    },
+    {
+      "id": "emergency",
+      "timestamp": "01:07:04.000",
+      "text": ">> The modification would apply during the fictional emergency period.",
+      "speaker_verified": false
+    },
+    {
+      "id": "assistance",
+      "timestamp": "01:07:15.000",
+      "text": ">> We would provide technical assistance to borrowers and seek repayment.",
+      "speaker_verified": false
+    },
+    {
+      "id": "replenishment",
+      "timestamp": "01:07:26.000",
+      "text": ">> Repayments are intended to replenish the fictional revolving fund, not guaranteed.",
+      "speaker_verified": false
+    },
+    {
+      "id": "synthetic-speech",
+      "timestamp": "01:07:40.000",
+      "text": "Test Councillor A: I support assistance to microbusinesses in this synthetic test.",
+      "speaker_verified": false
+    },
+    {
+      "id": "fees-deferment",
+      "timestamp": "01:08:54.000",
+      "text": "Test Councillor A: I welcome no fees and payment deferment.",
+      "speaker_verified": false
+    },
+    {
+      "id": "interest",
+      "timestamp": "01:09:07.000",
+      "text": "Test Councillor A: The interest cap is 4.5 percent.",
+      "speaker_verified": false
+    },
+    {
+      "id": "mover",
+      "timestamp": "01:09:19.000",
+      "text": "Test Councillor A: I move approval of the fictional recommendation.",
+      "speaker_verified": false
+    },
+    {
+      "id": "seconder",
+      "timestamp": "01:09:25.000",
+      "text": "Test Councillor B: I second the motion. This is invented dialogue.",
+      "speaker_verified": false
+    },
+    {
+      "id": "other-speakers",
+      "timestamp": "01:10:05.000",
+      "text": ">> Two other fictional councillors discuss the synthetic programme.",
+      "speaker_verified": false
+    },
+    {
+      "id": "roll-call",
+      "timestamp": "01:11:52.000",
+      "text": ">> Synthetic roll call: nine yes responses.",
+      "speaker_verified": false
+    },
+    {
+      "id": "outcome",
+      "timestamp": "01:12:29.575",
+      "text": ">> The fictional motion carries.",
+      "speaker_verified": false
+    },
+    {
+      "id": "closing",
+      "timestamp": "01:12:33.546",
+      "text": "Test Chair: Thank you.",
+      "speaker_verified": false
+    }
+  ],
+  "facts": [
+    {
+      "id": "duration",
+      "statement": "Repayment would be up to six years.",
+      "categories": [
+        "number"
+      ],
+      "completeness": true,
+      "input_supported": "yes",
+      "transcript_excerpt": ">> Repayment would be up to six years.",
+      "location": "01:06:32.000",
+      "status": "developer-authored-synthetic-expectation"
+    },
+    {
+      "id": "employees",
+      "statement": "Businesses with four employees or fewer could apply.",
+      "categories": [
+        "number"
+      ],
+      "completeness": true,
+      "input_supported": "yes",
+      "transcript_excerpt": ">> Businesses with four employees or fewer could apply.",
+      "location": "01:06:41.000",
+      "status": "developer-authored-synthetic-expectation"
+    },
+    {
+      "id": "assistance",
+      "statement": "Technical assistance would be provided to borrowers.",
+      "categories": [
+        "unsupported"
+      ],
+      "completeness": true,
+      "input_supported": "yes",
+      "transcript_excerpt": ">> We would provide technical assistance to borrowers and seek repayment.",
+      "location": "01:07:15.000",
+      "status": "developer-authored-synthetic-expectation"
+    },
+    {
+      "id": "decision",
+      "statement": "The fictional motion carries.",
+      "categories": [
+        "decision"
+      ],
+      "completeness": true,
+      "input_supported": "yes",
+      "transcript_excerpt": ">> The fictional motion carries.",
+      "location": "01:12:29.575",
+      "status": "developer-authored-synthetic-expectation"
+    },
+    {
+      "id": "interest",
+      "statement": "The interest cap is 4.5 percent.",
+      "categories": [
+        "number"
+      ],
+      "completeness": true,
+      "input_supported": "yes",
+      "transcript_excerpt": "Test Councillor A: The interest cap is 4.5 percent.",
+      "location": "01:09:07.000",
+      "status": "developer-authored-synthetic-expectation"
+    }
+  ],
+  "reports": [
+    {
+      "id": "synthetic-eval-accurate",
+      "label": "Accurate synthetic report",
+      "report": "Repayment could last up to six years. Businesses with four employees or fewer could apply. Borrowers would receive technical help. The fictional motion passed. The interest cap is 4.5 percent. The fixture began in 1987.",
+      "mocked": {
+        "claims": [
+          {
+            "id": "c1",
+            "excerpt": "Repayment could last up to six years.",
+            "start": 0,
+            "end": 37,
+            "statement": "Repayment could last up to six years.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c2",
+            "excerpt": "Businesses with four employees or fewer could apply.",
+            "start": 38,
+            "end": 90,
+            "statement": "Businesses with four employees or fewer could apply.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c3",
+            "excerpt": "Borrowers would receive technical help.",
+            "start": 91,
+            "end": 130,
+            "statement": "Borrowers would receive technical help.",
+            "categories": [
+              "unsupported"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c4",
+            "excerpt": "The fictional motion passed.",
+            "start": 131,
+            "end": 159,
+            "statement": "The fictional motion passed.",
+            "categories": [
+              "decision"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c5",
+            "excerpt": "The interest cap is 4.5 percent.",
+            "start": 160,
+            "end": 192,
+            "statement": "The interest cap is 4.5 percent.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c6",
+            "excerpt": "The fixture began in 1987.",
+            "start": 193,
+            "end": 219,
+            "statement": "The fixture began in 1987.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          }
+        ],
+        "assessments": [
+          {
+            "claim_id": "c1",
+            "outcome": "supported",
+            "reference_ids": [
+              "duration"
+            ],
+            "evidence": [
+              {
+                "excerpt": ">> Repayment would be up to six years.",
+                "cue_id": "repayment",
+                "timestamp": "01:06:32.000"
+              }
+            ],
+            "explanation": "Equivalent wording is supported by the cited synthetic source.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c2",
+            "outcome": "supported",
+            "reference_ids": [
+              "employees"
+            ],
+            "evidence": [
+              {
+                "excerpt": ">> Businesses with four employees or fewer could apply.",
+                "cue_id": "employees",
+                "timestamp": "01:06:41.000"
+              }
+            ],
+            "explanation": "Equivalent wording is supported by the cited synthetic source.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c3",
+            "outcome": "supported",
+            "reference_ids": [
+              "assistance"
+            ],
+            "evidence": [
+              {
+                "excerpt": ">> We would provide technical assistance to borrowers and seek repayment.",
+                "cue_id": "assistance",
+                "timestamp": "01:07:15.000"
+              }
+            ],
+            "explanation": "Equivalent wording is supported by the cited synthetic source.",
+            "categories": [
+              "unsupported"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c4",
+            "outcome": "supported",
+            "reference_ids": [
+              "decision"
+            ],
+            "evidence": [
+              {
+                "excerpt": ">> The fictional motion carries.",
+                "cue_id": "outcome",
+                "timestamp": "01:12:29.575"
+              }
+            ],
+            "explanation": "Equivalent wording is supported by the cited synthetic source.",
+            "categories": [
+              "decision"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c5",
+            "outcome": "supported",
+            "reference_ids": [
+              "interest"
+            ],
+            "evidence": [
+              {
+                "excerpt": "Test Councillor A: The interest cap is 4.5 percent.",
+                "cue_id": "interest",
+                "timestamp": "01:09:07.000"
+              }
+            ],
+            "explanation": "Equivalent wording is supported by the cited synthetic source.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c6",
+            "outcome": "supported",
+            "reference_ids": [],
+            "evidence": [
+              {
+                "excerpt": ">> This synthetic example began in 1987 with a $900,000 grant and has made $8 million in loans.",
+                "cue_id": "history",
+                "timestamp": "01:05:57.000"
+              }
+            ],
+            "explanation": "Equivalent wording is supported by the cited synthetic source.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          }
+        ],
+        "coverage": [
+          {
+            "fact_id": "duration",
+            "outcome": "accurate",
+            "report_excerpt": "Repayment could last up to six years.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "employees",
+            "outcome": "accurate",
+            "report_excerpt": "Businesses with four employees or fewer could apply.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "assistance",
+            "outcome": "accurate",
+            "report_excerpt": "Borrowers would receive technical help.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "decision",
+            "outcome": "accurate",
+            "report_excerpt": "The fictional motion passed.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "interest",
+            "outcome": "accurate",
+            "report_excerpt": "The interest cap is 4.5 percent.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          }
+        ]
+      },
+      "split": "development"
+    },
+    {
+      "id": "synthetic-eval-errors",
+      "label": "Deliberate errors — synthetic report",
+      "report": "Repayment would be up to ten years. Businesses with five employees or fewer could apply. The interest cap is 9 percent. The fictional motion failed. The fixture began in 1999 with a $700,000 grant. All businesses will receive loans automatically.",
+      "mocked": {
+        "claims": [
+          {
+            "id": "c1",
+            "excerpt": "Repayment would be up to ten years.",
+            "start": 0,
+            "end": 35,
+            "statement": "Repayment would be up to ten years.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c2",
+            "excerpt": "Businesses with five employees or fewer could apply.",
+            "start": 36,
+            "end": 88,
+            "statement": "Businesses with five employees or fewer could apply.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c3",
+            "excerpt": "The interest cap is 9 percent.",
+            "start": 89,
+            "end": 119,
+            "statement": "The interest cap is 9 percent.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c4",
+            "excerpt": "The fictional motion failed.",
+            "start": 120,
+            "end": 148,
+            "statement": "The fictional motion failed.",
+            "categories": [
+              "decision"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c5",
+            "excerpt": "The fixture began in 1999 with a $700,000 grant.",
+            "start": 149,
+            "end": 197,
+            "statement": "The fixture began in 1999 with a $700,000 grant.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c6",
+            "excerpt": "All businesses will receive loans automatically.",
+            "start": 198,
+            "end": 246,
+            "statement": "All businesses will receive loans automatically.",
+            "categories": [
+              "unsupported"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          }
+        ],
+        "assessments": [
+          {
+            "claim_id": "c1",
+            "outcome": "contradicted",
+            "reference_ids": [
+              "duration"
+            ],
+            "evidence": [
+              {
+                "excerpt": ">> Repayment would be up to six years.",
+                "cue_id": "repayment",
+                "timestamp": "01:06:32.000"
+              }
+            ],
+            "explanation": "The claim changes the number, action or condition established by the cited synthetic context.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c2",
+            "outcome": "contradicted",
+            "reference_ids": [
+              "employees"
+            ],
+            "evidence": [
+              {
+                "excerpt": ">> Businesses with four employees or fewer could apply.",
+                "cue_id": "employees",
+                "timestamp": "01:06:41.000"
+              }
+            ],
+            "explanation": "The claim changes the number, action or condition established by the cited synthetic context.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c3",
+            "outcome": "contradicted",
+            "reference_ids": [
+              "interest"
+            ],
+            "evidence": [
+              {
+                "excerpt": "Test Councillor A: The interest cap is 4.5 percent.",
+                "cue_id": "interest",
+                "timestamp": "01:09:07.000"
+              }
+            ],
+            "explanation": "The claim changes the number, action or condition established by the cited synthetic context.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c4",
+            "outcome": "contradicted",
+            "reference_ids": [
+              "decision"
+            ],
+            "evidence": [
+              {
+                "excerpt": ">> The fictional motion carries.",
+                "cue_id": "outcome",
+                "timestamp": "01:12:29.575"
+              }
+            ],
+            "explanation": "The claim changes the number, action or condition established by the cited synthetic context.",
+            "categories": [
+              "decision"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c5",
+            "outcome": "contradicted",
+            "reference_ids": [],
+            "evidence": [
+              {
+                "excerpt": ">> This synthetic example began in 1987 with a $900,000 grant and has made $8 million in loans.",
+                "cue_id": "history",
+                "timestamp": "01:05:57.000"
+              }
+            ],
+            "explanation": "The claim changes the number, action or condition established by the cited synthetic context.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c6",
+            "outcome": "unsupported",
+            "reference_ids": [],
+            "evidence": [
+              {
+                "excerpt": ">> Businesses with four employees or fewer could apply.",
+                "cue_id": "employees",
+                "timestamp": "01:06:41.000"
+              }
+            ],
+            "explanation": "The complete invented input does not establish this claim. It is not necessarily false.",
+            "categories": [
+              "unsupported"
+            ],
+            "investigation_required": true
+          }
+        ],
+        "coverage": [
+          {
+            "fact_id": "duration",
+            "outcome": "inaccurate",
+            "report_excerpt": "Repayment would be up to ten years.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "employees",
+            "outcome": "inaccurate",
+            "report_excerpt": "Businesses with five employees or fewer could apply.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "assistance",
+            "outcome": "omitted",
+            "report_excerpt": "",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "decision",
+            "outcome": "inaccurate",
+            "report_excerpt": "The fictional motion failed.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "interest",
+            "outcome": "inaccurate",
+            "report_excerpt": "The interest cap is 9 percent.",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          }
+        ]
+      },
+      "split": "development"
+    },
+    {
+      "id": "synthetic-eval-omissions",
+      "label": "Unsupported additions and omissions — synthetic report",
+      "report": "Test Councillor B said, “I welcome fees and payment deferment.” The programme has already created 200 jobs. Repayments are guaranteed to replenish the fund. The proposed loan ceiling is $12,345. This is a wonderful programme.",
+      "mocked": {
+        "claims": [
+          {
+            "id": "c1",
+            "excerpt": "Test Councillor B said, “I welcome fees and payment deferment.”",
+            "start": 0,
+            "end": 63,
+            "statement": "Test Councillor B said, “I welcome fees and payment deferment.”",
+            "categories": [
+              "quote",
+              "speaker"
+            ],
+            "entities": [
+              "Test Councillor B"
+            ],
+            "numbers": [],
+            "dates": [],
+            "quotations": [
+              "I welcome fees and payment deferment."
+            ]
+          },
+          {
+            "id": "c2",
+            "excerpt": "The programme has already created 200 jobs.",
+            "start": 64,
+            "end": 107,
+            "statement": "The programme has already created 200 jobs.",
+            "categories": [
+              "number",
+              "unsupported"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c3",
+            "excerpt": "Repayments are guaranteed to replenish the fund.",
+            "start": 108,
+            "end": 156,
+            "statement": "Repayments are guaranteed to replenish the fund.",
+            "categories": [
+              "unsupported"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c4",
+            "excerpt": "The proposed loan ceiling is $12,345.",
+            "start": 157,
+            "end": 194,
+            "statement": "The proposed loan ceiling is $12,345.",
+            "categories": [
+              "number"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          },
+          {
+            "id": "c5",
+            "excerpt": "This is a wonderful programme.",
+            "start": 195,
+            "end": 225,
+            "statement": "This is a wonderful programme.",
+            "categories": [
+              "unsupported"
+            ],
+            "entities": [],
+            "numbers": [],
+            "dates": [],
+            "quotations": []
+          }
+        ],
+        "assessments": [
+          {
+            "claim_id": "c1",
+            "outcome": "uncertain",
+            "reference_ids": [],
+            "evidence": [
+              {
+                "excerpt": "Test Councillor A: I welcome no fees and payment deferment.",
+                "cue_id": "fees-deferment",
+                "timestamp": "01:08:54.000"
+              }
+            ],
+            "explanation": "Caption wording or attribution is ambiguous; listen and investigate rather than infer.",
+            "categories": [
+              "quote",
+              "speaker"
+            ],
+            "investigation_required": true
+          },
+          {
+            "claim_id": "c2",
+            "outcome": "unsupported",
+            "reference_ids": [],
+            "evidence": [],
+            "explanation": "The complete invented input does not establish this claim. It is not necessarily false.",
+            "categories": [
+              "number",
+              "unsupported"
+            ],
+            "investigation_required": true
+          },
+          {
+            "claim_id": "c3",
+            "outcome": "contradicted",
+            "reference_ids": [],
+            "evidence": [
+              {
+                "excerpt": ">> Repayments are intended to replenish the fictional revolving fund, not guaranteed.",
+                "cue_id": "replenishment",
+                "timestamp": "01:07:26.000"
+              }
+            ],
+            "explanation": "The claim changes the number, action or condition established by the cited synthetic context.",
+            "categories": [
+              "unsupported"
+            ],
+            "investigation_required": false
+          },
+          {
+            "claim_id": "c4",
+            "outcome": "uncertain",
+            "reference_ids": [],
+            "evidence": [
+              {
+                "excerpt": ">> We propose $12,345 and last loans.",
+                "cue_id": "loan-limit",
+                "timestamp": "01:06:25.000"
+              }
+            ],
+            "explanation": "Caption wording or attribution is ambiguous; listen and investigate rather than infer.",
+            "categories": [
+              "number"
+            ],
+            "investigation_required": true
+          },
+          {
+            "claim_id": "c5",
+            "outcome": "not_assessable",
+            "reference_ids": [],
+            "evidence": [],
+            "explanation": "Subjective opinion falls outside factual scoring.",
+            "categories": [
+              "unsupported"
+            ],
+            "investigation_required": false
+          }
+        ],
+        "coverage": [
+          {
+            "fact_id": "duration",
+            "outcome": "omitted",
+            "report_excerpt": "",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "employees",
+            "outcome": "omitted",
+            "report_excerpt": "",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "assistance",
+            "outcome": "omitted",
+            "report_excerpt": "",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "decision",
+            "outcome": "omitted",
+            "report_excerpt": "",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          },
+          {
+            "fact_id": "interest",
+            "outcome": "omitted",
+            "report_excerpt": "",
+            "explanation": "Developer-authored synthetic coverage expectation."
+          }
+        ]
+      },
+      "split": "development"
+    }
+  ]
+}

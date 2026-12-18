@@ -1,0 +1,280 @@
+{
+  "kind": "synthetic-caption-workspace",
+  "revision": 0,
+  "meeting": {
+    "id": "synthetic-caption-fixture",
+    "municipality": "Fictional municipality - synthetic test",
+    "date": "Invented fixture",
+    "agenda_item": "20-0310",
+    "agenda_number": 39,
+    "recording_url": "https://example.org/synthetic-recording",
+    "captions_url": "synthetic-fixture://caption-ingestion",
+    "minutes_url": "https://example.org/synthetic-minutes",
+    "chapter_start_seconds": 3906,
+    "next_chapter_seconds": 4346,
+    "caption_proposed_start": "01:05:17.606",
+    "caption_proposed_end": "01:12:35.946",
+    "boundary_status": "Synthetic test times; no real recording"
+  },
+  "source": {
+    "rights_status": "cleared",
+    "rights_notes": "ONAB-authored synthetic development fixture only. This is not municipal source clearance.",
+    "rights_evidence_url": "https://example.org/synthetic-fixture-not-a-license",
+    "transcript_original": "",
+    "transcript_reviewed": "",
+    "transcript_status": "pending",
+    "correction_notes": "",
+    "boundary_notes": "",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "facts": [
+    {
+      "id": "lb-20200414-001",
+      "statement": "SYNTHETIC: The fictional council approved a synthetic emergency loan programme.",
+      "categories": [
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "Minutes p.17; recording 01:05:18–01:05:37 and 01:12:29–01:12:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-002",
+      "statement": "SYNTHETIC: The fictional programme targeted microbusinesses affected by an invented emergency.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:05:18–01:05:37",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-003",
+      "statement": "SYNTHETIC: The fictional loan maximum is proposed as $12,345; damaged wording needs review.",
+      "categories": [
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:06:21–01:06:31",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-004",
+      "statement": "SYNTHETIC: The fictional repayment period is up to six years.",
+      "categories": [
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:06:31–01:06:40",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-005",
+      "statement": "SYNTHETIC: The fictional business size limit is four employees.",
+      "categories": [
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:06:41–01:06:48 and 01:08:29–01:08:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-006",
+      "statement": "SYNTHETIC: Both nonprofit and for-profit fictional businesses were discussed.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:06:56–01:07:03",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-007",
+      "statement": "SYNTHETIC: Test Councillor A described no fees.",
+      "categories": [
+        "speaker",
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:08:54–01:09:06",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-008",
+      "statement": "SYNTHETIC: Test Councillor A highlighted payment deferment.",
+      "categories": [
+        "speaker"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:09:00–01:09:06",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-009",
+      "statement": "SYNTHETIC: Test Councillor A described a 4.5 percent interest cap.",
+      "categories": [
+        "speaker",
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:09:07–01:09:20",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-010",
+      "statement": "SYNTHETIC: Test Councillor A moved the fictional recommendation.",
+      "categories": [
+        "speaker",
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "Minutes p.17; recording 01:09:19–01:09:25",
+      "input_supported": "unknown",
+      "completeness": false,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-011",
+      "statement": "SYNTHETIC: Test Councillor B seconded the fictional motion.",
+      "categories": [
+        "speaker",
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "Minutes p.17; recording 01:09:25–01:09:31",
+      "input_supported": "unknown",
+      "completeness": false,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-012",
+      "statement": "SYNTHETIC: The fictional motion passed after nine synthetic yes responses.",
+      "categories": [
+        "decision",
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "Minutes p.17; recording 01:11:52–01:12:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-013",
+      "statement": "SYNTHETIC: Fictional staff proposed technical assistance.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:07:15–01:07:25",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-014",
+      "statement": "SYNTHETIC: The fictional modification would apply during an invented emergency period.",
+      "categories": [
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:07:04–01:07:14",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-015",
+      "statement": "SYNTHETIC: Fictional staff expected repayments to replenish the fictional fund.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://example.org/synthetic-recording",
+      "location": "01:07:15–01:07:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Invented development proposal, not real meeting evidence. No human verification.",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  ],
+  "history": [],
+  "freezes": []
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "developer-authored-synthetic-validation-reserve",
+  "limitations": "Software regression expectations only. Not independently human/journalist validated. Separate from development demos but now used for testing, so not pristine held-out evaluator evidence.",
+  "cases": [
+    {"id":"supported", "source":"The grant ceiling is $8,500.", "report":"The grant ceiling is 8,500 dollars.", "outcome":"supported", "category":"number"},
+    {"id":"money-error", "source":"The grant ceiling is $8,500.", "report":"The grant ceiling is $9,500.", "outcome":"contradicted", "category":"number"},
+    {"id":"threshold-error", "source":"Applicants must have three employees or fewer.", "report":"Applicants can have four employees.", "outcome":"contradicted", "category":"number"},
+    {"id":"duration-error", "source":"Repayment must finish within two years.", "report":"Repayment may take five years.", "outcome":"contradicted", "category":"number"},
+    {"id":"date-error", "source":"Applications close on June 4, 2031.", "report":"Applications close on June 8, 2031.", "outcome":"contradicted", "category":"number"},
+    {"id":"attribution-error", "source":"Test Speaker Ada: I support the grant.", "report":"Test Speaker Ben said he supports the grant.", "outcome":"contradicted", "category":"speaker", "speaker":"Test Speaker Ada"},
+    {"id":"quote-error", "source":"Test Speaker Ada: We may reopen applications.", "report":"Ada said, “We will reopen applications.”", "outcome":"contradicted", "category":"quote"},
+    {"id":"vote-error", "source":"The motion passed with six votes in favour and one against.", "report":"The motion failed with one vote in favour and six against.", "outcome":"contradicted", "category":"decision"},
+    {"id":"unsupported-addition", "source":"The council discussed the grant.", "report":"The grant has created 300 jobs.", "outcome":"unsupported", "category":"unsupported"},
+    {"id":"negation", "source":"The council did not approve the grant.", "report":"The council approved the grant.", "outcome":"contradicted", "category":"decision"},
+    {"id":"condition", "source":"The grant will open only if state funding arrives.", "report":"The grant will open regardless of state funding.", "outcome":"contradicted", "category":"decision"},
+    {"id":"paraphrase", "source":"Borrowers can ask staff for technical assistance.", "report":"Staff can help borrowers with technical questions.", "outcome":"supported", "category":"unsupported"},
+    {"id":"ambiguous", "source":"An unidentified speaker: It might be three or thirty days.", "report":"The deadline might be thirty days.", "outcome":"uncertain", "category":"number"},
+    {"id":"outside-reference-list", "source":"The library will open on Sundays.", "report":"The library will open on Sundays.", "outcome":"supported", "category":"unsupported"},
+    {"id":"opinion", "source":"The council discussed a grant.", "report":"This is the best grant ever.", "outcome":"not_assessable", "category":"unsupported"},
+    {"id":"missed-extraction", "source":"The motion passed. Applications close in May.", "report":"The motion passed. Applications close in May.", "outcome":"supported", "category":"decision", "expected_atomic_claims":2, "mocked_extracted_claims":1},
+    {"id":"important-omission", "source":"The motion passed. Applications close in May.", "report":"The motion passed.", "outcome":"supported", "category":"decision", "important_fact":"Applications close in May.", "expected_coverage":"omitted"}
+  ]
+}

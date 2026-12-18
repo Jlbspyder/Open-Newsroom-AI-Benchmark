@@ -1,0 +1,12 @@
+{
+  "id": "intentional-errors-v1",
+  "kind": "mock",
+  "model": null,
+  "summary": "MOCK SUMMARY WITH INTENTIONAL ERRORS: Seattle council rejected CB 120708. It adopted a budget for 2025. The ordinance number was 126955.",
+  "claim_extraction": "Hand-authored fixture claims and reference mappings; no AI extraction",
+  "claims": [
+    {"id": "c1", "text": "Seattle council rejected CB 120708.", "category": "decision", "fact_id": "decision", "value": "rejected"},
+    {"id": "c2", "text": "It adopted a budget for 2025.", "category": "number", "fact_id": "year", "value": 2025},
+    {"id": "c3", "text": "The ordinance number was 126955.", "category": "number", "fact_id": "ordinance", "value": 126955}
+  ]
+}

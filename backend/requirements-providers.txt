@@ -1,0 +1,6 @@
+# Optional: synthetic mocked generation works without these SDKs.
+-r requirements.txt
+openai>=2,<3
+anthropic>=0.79,<1
+google-genai>=1.50,<3
+python-dotenv>=1,<2

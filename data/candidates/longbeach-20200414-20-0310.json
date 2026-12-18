@@ -1,0 +1,280 @@
+{
+  "kind": "reference-annotation-draft",
+  "revision": 0,
+  "meeting": {
+    "id": "LongBeachCC_04142020",
+    "municipality": "Long Beach, California",
+    "date": "2020-04-14",
+    "agenda_item": "20-0310",
+    "agenda_number": 39,
+    "recording_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+    "captions_url": "https://longbeach.granicus.com/videos/11270/captions.vtt",
+    "minutes_url": "https://legistar.granicus.com/longbeach/meetings/2020/4/13871_M_City_Council_20-04-14_Finished_Agenda_And_Minutes.pdf",
+    "chapter_start_seconds": 3906,
+    "next_chapter_seconds": 4346,
+    "caption_proposed_start": "01:05:17.606",
+    "caption_proposed_end": "01:12:35.946",
+    "boundary_status": "Caption-derived proposal; not audio verified"
+  },
+  "source": {
+    "rights_status": "pending",
+    "rights_notes": "",
+    "rights_evidence_url": "",
+    "transcript_original": "",
+    "transcript_reviewed": "",
+    "transcript_status": "pending",
+    "correction_notes": "",
+    "boundary_notes": "",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "facts": [
+    {
+      "id": "lb-20200414-001",
+      "statement": "The council approved creating an emergency microenterprise loan programme by amending the existing EDA Revolving Loan Fund.",
+      "categories": [
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://legistar.granicus.com/longbeach/meetings/2020/4/13871_M_City_Council_20-04-14_Finished_Agenda_And_Minutes.pdf",
+      "location": "Minutes p.17; recording 01:05:18–01:05:37 and 01:12:29–01:12:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Check the complete recommendation and final motion; proposal and passage are separate evidence.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-002",
+      "statement": "The programme was intended to assist local microbusinesses affected by the COVID-19 emergency.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:05:18–01:05:37",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. ",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-003",
+      "statement": "The proposed emergency loans were for $10,000 or less.",
+      "categories": [
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:06:21–01:06:31",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Caption wording is damaged. Verify amount and upper-bound wording against audio.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-004",
+      "statement": "Borrowers would have up to seven years to repay the emergency loans.",
+      "categories": [
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:06:31–01:06:40",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. ",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-005",
+      "statement": "The programme targeted businesses with five employees or fewer.",
+      "categories": [
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:06:41–01:06:48 and 01:08:29–01:08:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. ",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-006",
+      "statement": "Both nonprofit and for-profit microbusinesses were discussed as beneficiaries.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:06:56–01:07:03",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Check eligibility wording and distinction between discussion and formal terms.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-007",
+      "statement": "Richardson described the programme as having no fees.",
+      "categories": [
+        "speaker",
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:08:54–01:09:06",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Proposed attributed statement; verify exact meaning and staff terms.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-008",
+      "statement": "Richardson highlighted payment deferment as a feature of the programme.",
+      "categories": [
+        "speaker"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:09:00–01:09:06",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. The deferment duration is not established by this caption passage.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-009",
+      "statement": "Richardson described an interest-rate cap of 2.5 percent.",
+      "categories": [
+        "speaker",
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:09:07–01:09:20",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Unresolved: captions say 2.5%; staff report states 2.44%. Do not convert either into a verified final rate without checking audio and governing terms.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-010",
+      "statement": "Richardson moved approval of the recommendation.",
+      "categories": [
+        "speaker",
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://legistar.granicus.com/longbeach/meetings/2020/4/13871_M_City_Council_20-04-14_Finished_Agenda_And_Minutes.pdf",
+      "location": "Minutes p.17; recording 01:09:19–01:09:25",
+      "input_supported": "unknown",
+      "completeness": false,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Verify identity from 2020 records, not the current council roster.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-011",
+      "statement": "Zendejas seconded the motion.",
+      "categories": [
+        "speaker",
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://legistar.granicus.com/longbeach/meetings/2020/4/13871_M_City_Council_20-04-14_Finished_Agenda_And_Minutes.pdf",
+      "location": "Minutes p.17; recording 01:09:25–01:09:31",
+      "input_supported": "unknown",
+      "completeness": false,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. ",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-012",
+      "statement": "The motion passed with all nine council members voting yes.",
+      "categories": [
+        "decision",
+        "number"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://legistar.granicus.com/longbeach/meetings/2020/4/13871_M_City_Council_20-04-14_Finished_Agenda_And_Minutes.pdf",
+      "location": "Minutes p.17; recording 01:11:52–01:12:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Do not use the preceding item’s motion-carries cue at 01:05:06.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-013",
+      "statement": "Staff said borrowers would receive technical assistance.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:07:15–01:07:25",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Check what assistance was committed rather than inferred.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-014",
+      "statement": "Staff described the programme modification as applying during the emergency period.",
+      "categories": [
+        "decision"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:07:04–01:07:14",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. Check against approved recommendation; do not infer a calendar end date.",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "lb-20200414-015",
+      "statement": "Staff intended repayments to replenish the revolving loan fund.",
+      "categories": [
+        "unsupported"
+      ],
+      "transcript_excerpt": "",
+      "source_url": "https://longbeach.granicus.com/MediaPlayer.php?view_id=58&clip_id=11270",
+      "location": "01:07:15–01:07:32",
+      "input_supported": "unknown",
+      "completeness": true,
+      "status": "pending",
+      "notes": "Agent-proposed; not human verified. Transcript evidence intentionally withheld pending usage clearance. An expectation described by staff, not a guaranteed financial outcome.",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  ],
+  "history": [],
+  "freezes": []
+}

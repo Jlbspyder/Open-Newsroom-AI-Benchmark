@@ -1,0 +1,6 @@
+kind,category,numerator,denominator,uncertain,excluded,rate
+mock,quote,0,0,0,0,
+mock,speaker,0,0,0,0,
+mock,number,1,2,0,0,0.5
+mock,decision,0,1,0,0,0.0
+mock,unsupported,0,0,0,0,

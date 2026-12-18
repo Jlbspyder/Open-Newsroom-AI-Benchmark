@@ -1,0 +1,114 @@
+{
+  "kind": "mock",
+  "label": "MOCK DEMONSTRATION - not AI model benchmark results",
+  "schema_version": "0.1",
+  "category_version": "0.1-provisional",
+  "dataset_id": "seattle-2023-11-21-demo-v1",
+  "report_id": "intentional-errors-v1",
+  "model": null,
+  "summary": "MOCK SUMMARY WITH INTENTIONAL ERRORS: Seattle council rejected CB 120708. It adopted a budget for 2025. The ordinance number was 126955.",
+  "input_hashes": {
+    "dataset": "7113f20bf6e84eac95d2327529721b4e54da4a6477a8a40ae89e713b3dc9da3e",
+    "report": "14454351f4f1258a67bb7096e8862ff0cde8797af71000e6d9dc9ff2c356239c",
+    "categories": "3a60f4111a3185d4e094d139941f0bd90bff8a6ec39a9edfbc77f0d1a7f63656"
+  },
+  "limitations": [
+    "Hand-authored summary and claim mapping; no model generation or judging",
+    "Official-record fields, not transcript-to-report evaluation",
+    "Source-checked by agent; no human verification or newsroom validation",
+    "Only decision and numerical exact checks implemented; other categories remain N/A"
+  ],
+  "metrics": [
+    {
+      "id": "quote",
+      "label": "Quotation accuracy",
+      "numerator": 0,
+      "denominator": 0,
+      "uncertain": 0,
+      "excluded": 0,
+      "contradicted": 0,
+      "rate": null
+    },
+    {
+      "id": "speaker",
+      "label": "Speaker attribution accuracy",
+      "numerator": 0,
+      "denominator": 0,
+      "uncertain": 0,
+      "excluded": 0,
+      "contradicted": 0,
+      "rate": null
+    },
+    {
+      "id": "number",
+      "label": "Material numerical accuracy",
+      "numerator": 1,
+      "denominator": 2,
+      "uncertain": 0,
+      "excluded": 0,
+      "contradicted": 1,
+      "rate": 0.5
+    },
+    {
+      "id": "decision",
+      "label": "Vote and decision accuracy",
+      "numerator": 0,
+      "denominator": 1,
+      "uncertain": 0,
+      "excluded": 0,
+      "contradicted": 1,
+      "rate": 0.0
+    },
+    {
+      "id": "unsupported",
+      "label": "Unsupported factual claim rate",
+      "numerator": 0,
+      "denominator": 0,
+      "uncertain": 0,
+      "excluded": 0,
+      "contradicted": 0,
+      "rate": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Seattle council rejected CB 120708.",
+      "category": "decision",
+      "fact_id": "decision",
+      "value": "rejected",
+      "status": "contradicted",
+      "reason": "Exact structured comparison; subject established by hand-authored reference mapping",
+      "evidence": {
+        "source_url": "https://seattle.legistar.com/LegislationDetail.aspx?GUID=CEA892E0-ED47-4C3B-8B48-BEF56172EE47&ID=6404509",
+        "locator": "History: November 21, 2023 City Council passed Pass; corroborated by meeting item CB 120708"
+      }
+    },
+    {
+      "id": "c2",
+      "text": "It adopted a budget for 2025.",
+      "category": "number",
+      "fact_id": "year",
+      "value": 2025,
+      "status": "contradicted",
+      "reason": "Exact structured comparison; subject established by hand-authored reference mapping",
+      "evidence": {
+        "source_url": "https://seattle.legistar.com/LegislationDetail.aspx?GUID=CEA892E0-ED47-4C3B-8B48-BEF56172EE47&ID=6404509",
+        "locator": "Title: budget for The City of Seattle for 2024; corroborated by meeting item title"
+      }
+    },
+    {
+      "id": "c3",
+      "text": "The ordinance number was 126955.",
+      "category": "number",
+      "fact_id": "ordinance",
+      "value": 126955,
+      "status": "correct",
+      "reason": "Exact structured comparison; subject established by hand-authored reference mapping",
+      "evidence": {
+        "source_url": "https://seattle.legistar.com/LegislationDetail.aspx?GUID=CEA892E0-ED47-4C3B-8B48-BEF56172EE47&ID=6404509",
+        "locator": "Legislation Details: Ordinance No: Ord 126955"
+      }
+    }
+  ]
+}
