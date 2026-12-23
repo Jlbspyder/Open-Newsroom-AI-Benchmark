@@ -2,6 +2,22 @@
 
 An independent, free and open-source platform that helps newsrooms evaluate and compare the reliability of AI tools on real journalism tasks.
 
+## Run locally
+
+Install dependencies with `npm install`, then run `npm run dev` and open
+http://127.0.0.1:5173/. Vite compiles React and TypeScript and reloads changes
+automatically.
+
+To use the VS Code **Live Server** extension, run `npm run build` first, then
+click **Go Live** and open http://127.0.0.1:5500/. The workspace settings point
+Live Server at `dist`, which contains the compiled site. Run the build again
+after editing source files, or use `npm run build -- --watch` to rebuild as you
+work. Live Server serves the public site; the local admin workspace requires
+Vite and the backend service.
+
+On Windows PowerShell, use `npm.cmd` in place of `npm` if script execution is
+disabled (for example, `npm.cmd run dev`).
+
 ## Overview
 
 As AI becomes increasingly integrated into newsroom workflows, journalists need reliable, independent evidence to determine which models are suitable for their work.
@@ -58,6 +74,10 @@ The initial real-world benchmark will use municipal meeting transcripts from Mee
 
 - [MeetingBank Dataset](https://zenodo.org/records/7989108)
 - [MeetingBank Research Paper — Hu et al., ACL 2023](https://aclanthology.org/2023.acl-long.906/)
+
+## Links
+
+Live Site URL: https://open-newsroom-ai-benchmark.gbadebodebo24.workers.dev/
 
 ## Roadmap
 

@@ -1,0 +1,5 @@
+{
+    "python.terminal.useEnvFile": true,
+    "liveServer.settings.root": "/dist",
+    "liveServer.settings.port": 5500
+}
